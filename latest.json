@@ -1,11 +1,11 @@
 {
-  "version": "3.0.1",
-  "notes": "LouxosLab 3.0.1",
-  "pub_date": "2026-11-10T17:26:26Z",
+  "version": "3.4.0",
+  "notes": "LouxosLab 3.4.0",
+  "pub_date": "2026-12-12T13:51:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbnRIYlJOZUhWdFQza0RGSGJmcyt2aWg1WW5WaGFtY3R4Y2VCc3V5S05jOS9OMElRUzlmanBVLys0MjdUSG9FWmtoOXc0YUZKU0E0WC9nUlZSZXIvREYwR3J4TEpOQ2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzMxNTgyCWZpbGU6TG91eG9zTGFiXzMuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjAuMQozUE9BaVJ4NjhyS2RkR1RDV1NaR2RZMVdZU2RsNzdDWE5TcjVqSWk4b2s1WXcxQnMzeVJZekZWNVBFU1dvZXpBeDB0bkpRZyt5S2pVNGxHVXBlcnZDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Louxos/louxoslab-releases/main/windows/LouxosLab_3.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbnRIYlJOZUhWdFc4cy91OGJTWjJFZVJiTGl5ZGprcUx4dGdIRTA0ZnNYME5XRVg1WmtpRjhLZjJxT29URjdZamU2YzF4U25jUWVQd0RtL21IeENRSm5aSHZsZ2JHRkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgzNDc2CWZpbGU6TG91eG9zTGFiXzMuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjQuMApGbFV1dXhlMHhWTEE2SlVZTE5KbU53S1VKMmsvcDRrR1JXZ3JHZk1qblBYQlZWVmw0akRJcDBUZnNjS25tSjRBTCtUYmhLRjJCa1d1Mzhvb1pXeWlDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Louxos/louxoslab-releases/main/windows/LouxosLab_3.4.0_x64-setup.exe"
     }
   }
 }
